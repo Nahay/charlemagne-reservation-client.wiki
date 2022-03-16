@@ -11,7 +11,7 @@
 
 [Partie administrateur](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur)
 - [Accueil](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur#accueil)
-- [Réservations](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur#commandes)
+- [Réservations](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur#r%C3%A9servations)
 - [Comptes](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur#comptes)
 - [Dates](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur#dates)
 - [Plats](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Administrateur#plats)
