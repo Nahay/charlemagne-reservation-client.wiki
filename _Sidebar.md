@@ -1,13 +1,13 @@
 # Sommaire
 
-[Partie utilisateur](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur)
-- [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#accueil)
-- [Contact](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#contact)
-- [Réserver](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#commander)
-- [Passer réservation](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#passer-commande)
-- [Historique](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#historique)
-- [Profil]()
-- [Thèmes](https://github.com/Nahay/Charlemagne/wiki/Partie-utilisateur#th%C3%A8mes)
+[Partie utilisateur](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur)
+- [Accueil](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#accueil)
+- [Profil](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#profil)
+- [Réserver](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#r%C3%A9server)
+- [Passer réservation](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#passer-r%C3%A9servation)
+- [Historique](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#historique)
+- [Contact](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#contact)
+- [Thèmes](https://github.com/Nahay/charlemagne-reservation-client/wiki/Partie-Utilisateur#th%C3%A8mes)
 
 [Partie administrateur](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur)
 - [Accueil](https://github.com/Nahay/Charlemagne/wiki/Partie-administrateur#accueil)
