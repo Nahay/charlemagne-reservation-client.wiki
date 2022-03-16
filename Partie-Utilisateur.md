@@ -20,16 +20,6 @@
 
 <br/>
 
-# Contact
-
-![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Contact.png)
-
-- Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables.
-- Si l'on est connecté, les input nom et email seront remplis automatiquement.
-- Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
-
-<br/>
-
 # Commander
 
 ![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Commander.png)
@@ -104,3 +94,13 @@ Un récapitulatif de la commande apparaîtra si la commande est une réussite :
 ![Thème clair](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Theme_clair.png)
 
 - En cliquant sur l'icone 💡 , le site basculera sur le thème clair, tandis que l'icone 🌙 fera basculer le site sur le thème sombre.
+
+<br/>
+
+# Contact
+
+![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Contact.png)
+
+- Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables.
+- Si l'on est connecté, les input nom et email seront remplis automatiquement.
+- Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
