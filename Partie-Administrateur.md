@@ -8,7 +8,7 @@ Page d'accueil du panel admin dans laquelle l'administrateur pourra personnalise
 
 <br/>
 
-# Commandes
+# Réservations
 La page de gestion des commandes est présentée de la manière suivante : 
 
 - Une partie gauche qui contient un calendrier avec toutes les dates où il y a des ventes à emporter (cases orange)
