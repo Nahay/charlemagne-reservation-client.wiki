@@ -25,7 +25,7 @@
 ![Page contact](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Contact.png)
 
 - Cette page contient toutes les informations nécessaires afin de prendre contact avec les responsables.
-
+- Si l'on est connecté, les input nom et email seront remplis automatiquement.
 - Au moment d'envoyer le message, le formulaire va vérifier que toutes les informations sont complètes et valides, grâce à une vérification regex. 
 
 <br/>
