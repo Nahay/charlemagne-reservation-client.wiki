@@ -4,9 +4,19 @@
 
 - Page sur laquelle l'utilisateur va être redirigé par défaut.
 
-- Cette page dispose d'un message d'accueil personnalisable par l'administrateur : ici "Nous faisons des ventes à emporter !".
+- Cette page dispose d'un message d'accueil personnalisable par l'administrateur : ici "Venez réserver !".
 
-- Si l'utilisateur est connecté, les onglets profil et historique sera accessible dans le menu.
+- Si l'utilisateur est connecté, les onglets profil et historique seront accessibles dans le menu.
+
+<br/>
+
+# Profil
+
+![Page profil](https://raw.githubusercontent.com/Nahay/Assets/master/)
+
+- Cette page contient toutes les informations du compte connecté (nom, prénom, email, tel, commentaire).
+
+- Il sera possible d'y modifier son nom, prénom, numéro de téléphone et commentaire de réservation.
 
 <br/>
 
