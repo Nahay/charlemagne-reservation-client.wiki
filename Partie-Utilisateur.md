@@ -32,7 +32,7 @@
 
 # Commander
 
-![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander.png)
+![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Commander.png)
 
 - Cette page contient d'une part un affichage permettant de sélectionner une date, et d'autre part les détails de la date sélectionnée.
 
@@ -44,7 +44,7 @@ Les dates peuvent être affichées sous deux formats différents :
 
 - La liste affichant uniquement les dates possédant des ventes à emporter à partir de J-7 près 
 
-    <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Liste.png" width="60%" alt="Liste">
+    <img src ="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Commander_Liste.png" width="60%" alt="Liste">
 
 &nbsp;
 
@@ -52,7 +52,7 @@ Les plats présents à ce jour sont affichés lors du clic sur une de ces dates.
 
 <br/>
 
-![Description d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Commander_Details.png)\
+![Description d'un plat](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Commander_Details.png)\
 *En passant la souris sur le nom d'un plat, sa description est affichée.* 
 
 <br/>
