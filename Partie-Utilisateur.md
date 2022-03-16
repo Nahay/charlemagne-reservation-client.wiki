@@ -20,9 +20,9 @@
 
 <br/>
 
-# Commander
+# Réserver
 
-![Page commander](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Commander.png)
+![Page réserver](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne%20Reservation/Client/Commander.png)
 
 - Cette page contient d'une part un affichage permettant de sélectionner une date, et d'autre part les détails de la date sélectionnée.
 
@@ -47,27 +47,25 @@ Les plats présents à ce jour sont affichés lors du clic sur une de ces dates.
 
 <br/>
 
-Lors du clic sur le bouton Commander se situant sous la liste des plats, on accédera à la page permettant de passer sa commande.
+Lors du clic sur le bouton Réserver se situant sous la liste des plats, on accédera à la page permettant de passer sa réservation.
 
 <br/>
 
-# Passer commande
+# Passer réservation
 
-![Page passer commande](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Passer_Commande.png)
+![Page passer réservation](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Passer_Commande.png)
 
-Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui permettra de passer une commande.
+Après le choix d'une date, l'utilisateur arrivera sur cette page, laquelle lui permettra de passer une réservation.
 
-- Des renseignements sur les commandes et la date en question seront fournis en haut de la page par l'administrateur.
+- Des renseignements sur les réservations et la date en question seront fournis en haut de la page par l'administrateur.
 
-- L'utilisateur va pouvoir choisir la quantité voulue de chacun des plats proposés en tapant le nombre lui-même, ou en cliquant sur les boutons + et - . S'il choisit une quantité supérieure au nombre restant, un message d'erreur apparaîtra.
+- L'utilisateur va pouvoir saisir le nombre de places voulu en tapant le nombre lui-même, ou en cliquant sur les boutons + et - . S'il choisit une quantité supérieure au nombre disponible, un message d'erreur apparaîtra.
 
-- Une heure à laquelle on viendra chercher sa commande devra être renseignée. Cette heure sera définie dans un intervalle choisi par l'administrateur sur cette date. Si l'utilisateur choisit une heure hors de cet intervalle, un message d'erreur apparaîtra.
-
-- L'utilisateur aura la possibilité de laisser un commentaire sur sa commande, et de préciser s'il a l'intention d'amener ses propres contenants, ainsi que de recevoir un email de confirmation de commande.
+- L'utilisateur aura la possibilité de laisser un commentaire sur sa commande, et de préciser s'il veut recevoir un email de confirmation de commande.
 
 &nbsp;
 
-Un récapitulatif de la commande apparaîtra si la commande est une réussite :
+Un récapitulatif de la réservation apparaîtra si celle-ci est une réussite :
 
 <img src="https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/Summary.png" alt="Summary" width="700" height="600"/>
 
@@ -77,7 +75,7 @@ Un récapitulatif de la commande apparaîtra si la commande est une réussite :
 
 ![Page historique](https://raw.githubusercontent.com/Nahay/Assets/master/Charlemagne/Client/History.png)
 
-- Cette page recense toutes les commandes d'un utilisateur. En cliquant sur celles-ci on peut en observer leur contenu.
+- Cette page recense toutes les réservations d'un utilisateur. En cliquant sur celles-ci on peut en observer leur contenu.
 
 - Il faut au préalable être connecté sur le site pour y avoir accès.
 
